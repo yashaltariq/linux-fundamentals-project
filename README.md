@@ -74,3 +74,16 @@ Port 80 is published to make the website accessible through the EC2 public IP.
 
 4. Open the EC2 public IP in a web browser.
 5. Verify that the website is accessible.
+## System Requirements
+
+- AWS EC2 Ubuntu Server
+- Docker Engine
+- Nginx Alpine image
+- Git
+- Bash shell
+- Internet connection
+
+## Network Configuration
+
+- SSH: TCP port 22
+- HTTP: TCP port 80
