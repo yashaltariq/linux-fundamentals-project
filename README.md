@@ -64,3 +64,13 @@ linux-fundamentals-project/
 
 The application runs inside an Nginx Alpine Docker container.
 Port 80 is published to make the website accessible through the EC2 public IP.
+## Deployment Instructions
+
+1. Connect to the Ubuntu EC2 instance.
+2. Navigate to the project directory.
+3. Run the deployment script:
+
+   ./scripts/deploy.sh
+
+4. Open the EC2 public IP in a web browser.
+5. Verify that the website is accessible.
