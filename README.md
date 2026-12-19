@@ -87,3 +87,13 @@ Port 80 is published to make the website accessible through the EC2 public IP.
 
 - SSH: TCP port 22
 - HTTP: TCP port 80
+## Security Measures
+
+- UFW firewall configured to restrict incoming traffic.
+- SSH root login disabled.
+- SSH password authentication disabled.
+- Public-key authentication enabled.
+- Automatic security updates configured.
+- Docker container configured with automatic restart.
+- Lynis security audit performed.
+- Git ignore rules configured to prevent accidental upload of sensitive files.
