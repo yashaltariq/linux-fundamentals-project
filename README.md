@@ -40,3 +40,27 @@ Cron schedules the health check every five minutes and the website backup daily 
 
 ## Website
 http://16.178.155.210
+## Project Structure
+
+linux-fundamentals-project/
+├── Dockerfile
+├── README.md
+├── .gitignore
+├── .dockerignore
+├── site/
+│   ├── index.html
+│   ├── about.html
+│   ├── projects.html
+│   ├── contact.html
+│   ├── health.txt
+│   ├── style.css
+│   └── images/
+└── scripts/
+    ├── deploy.sh
+    ├── healthcheck.sh
+    └── backup.sh
+
+## Deployment
+
+The application runs inside an Nginx Alpine Docker container.
+Port 80 is published to make the website accessible through the EC2 public IP.
